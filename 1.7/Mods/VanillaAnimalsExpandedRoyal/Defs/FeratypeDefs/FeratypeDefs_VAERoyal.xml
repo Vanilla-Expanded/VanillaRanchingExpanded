@@ -15,8 +15,8 @@
 			<li>VRE_AverageWildness</li>
 			<li>VRE_AverageMetabolism</li>
 			<li>VRE_AverageBuild</li>
-			<li>VRE_AverageIntelligence</li>
-			<li>VRE_AverageEggYield</li>		
+			<li>VRE_AdvancedIntelligence</li>
+			<li>VRE_BarrenEggYield</li>		
 		</animalGenes>
 	</VEF.AnimalGenes.FeratypeDef>
 	
