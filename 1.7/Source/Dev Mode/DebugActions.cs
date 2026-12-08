@@ -43,7 +43,7 @@ namespace VanillaRanchingExpanded
                             {
                                 Messages.Message("VRE_CantApply".Translate(gene.LabelCap, thing.LabelCap), thing,
                                     MessageTypeDefOf.RejectInput, false);
-                                return;
+                                continue;
                             }
 
                         }

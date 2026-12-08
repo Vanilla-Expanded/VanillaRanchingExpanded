@@ -1,5 +1,6 @@
-﻿using System.Collections.Generic;
-using RimWorld;
+﻿using RimWorld;
+using RimWorld.QuestGen;
+using System.Collections.Generic;
 using Verse;
 using Verse.AI;
 
@@ -49,8 +50,15 @@ namespace VanillaRanchingExpanded
                 yield return Toils_Goto.GotoThing(TargetIndex.B, PathEndMode.Touch).FailOnDespawnedOrNull(TargetIndex.B);
 
             }
+            
 
             Toil toil = Toils_General.Wait(useDuration);
+            toil.initAction = () =>
+            {
+                Pawn animal = job.targetB.Thing as Pawn;
+               
+                PawnUtility.ForceWait(animal, 2500, pawn);
+            };
             toil.WithProgressBarToilDelay(TargetIndex.B);
             if (job.targetB != null)
             {
