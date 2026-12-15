@@ -34,7 +34,7 @@
       <Private>False</Private>
     </Reference>
     <Reference Include="VEF">
-      <HintPath>..\..\..\VanillaExpandedFramework\1.7\Assemblies\VEF.dll</HintPath>
+      <HintPath>$(FrameworkAssemblyPath)</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Waylith">

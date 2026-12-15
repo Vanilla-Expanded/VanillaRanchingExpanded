@@ -5,6 +5,7 @@
 		<giverClass>VanillaRanchingExpanded.WorkGiver_RefillAnimalTrough</giverClass>
 		<workType>Hauling</workType>
 		<priorityInType>16</priorityInType>
+		<directOrderable>false</directOrderable>
 		<verb>refill</verb>
 		<gerund>refilling</gerund>
 		<requiredCapacities>

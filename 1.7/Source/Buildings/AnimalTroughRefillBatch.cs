@@ -8,19 +8,30 @@ namespace VanillaRanchingExpanded
         private const float RoundingTolerance = 0.000001f;
         internal float remainingNutrition;
         internal bool started;
+        internal bool manual;
+        internal int lastProgressTick = -1;
         internal int nextCheckTick = -1;
         internal bool Active => remainingNutrition > RoundingTolerance;
 
-        internal void Approve(float missingNutrition)
+        internal void Approve(float missingNutrition, int now, bool manual = false)
         {
             remainingNutrition = Math.Max(0f, missingNutrition);
             started = false;
+            this.manual = manual && Active;
+            lastProgressTick = now;
+        }
+
+        internal bool IsStalled(int now, bool hasDeliveryJob)
+        {
+            return Active && !hasDeliveryJob && lastProgressTick >= 0 && now - lastProgressTick >= CheckInterval;
         }
 
         internal void Complete(int now)
         {
             remainingNutrition = 0f;
             started = false;
+            manual = false;
+            lastProgressTick = -1;
             nextCheckTick = now + CheckInterval;
         }
 
@@ -34,6 +45,7 @@ namespace VanillaRanchingExpanded
         internal void Delivered(float nutrition, int now)
         {
             remainingNutrition = Math.Max(0f, remainingNutrition - nutrition);
+            lastProgressTick = now;
             if (!Active) Complete(now);
         }
 

@@ -15,7 +15,7 @@ namespace VanillaRanchingExpanded
         {
             Building_AnimalTrough trough = Trough;
             return trough != null && base.TryMakePreToilReservations(errorOnFailed) &&
-                pawn.Reserve(trough, job, errorOnFailed: errorOnFailed) && trough.TryStartRefill();
+                pawn.Reserve(trough, job, errorOnFailed: errorOnFailed) && trough.TryStartRefill(job.playerForced);
         }
 
         protected override IEnumerable<Toil> MakeNewToils()
