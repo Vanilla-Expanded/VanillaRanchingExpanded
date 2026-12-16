@@ -5,7 +5,7 @@
 
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_PerfectVitality</defName>
-		<description>Carrier of this gene gains unparalleled physical resilience, allowing for rapid recovery from wounds and infections. They possess a robust constitution that renders them impervious to environmental hazards and toxins, while significantly bolstering their overall durability.</description>
+		<description>Carrier of this gene possesses an exceptionally robust constitution. It withstands greater injury, heals rapidly, develops immunity quickly and resists toxins and environmental pollution.</description>
 		<label>perfect vitality</label>
 		<stability>-2</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Vitality</iconPath>
@@ -37,7 +37,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AverageVitality</defName>
-		<description>Carrier of this gene represents a baseline state of vitality and provides no bonuses or penalties.</description>
+		<description>Carrier of this gene possesses average vitality, providing no bonuses or penalties.</description>
 		<label>average vitality</label>
 		<stability>0</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Vitality</iconPath>
@@ -76,7 +76,7 @@
 	
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_VeryFast</defName>
-		<description>Carrier of this gene moves with incredible speed, allowing them to traverse local area rapidly and keep fast pace with caravans.</description>
+		<description>Carrier of this gene possesses exceptional speed. It moves quickly and carries riders at a faster pace on caravan journeys.</description>
 		<label>very fast</label>
 		<stability>-2</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Speed</iconPath>
@@ -102,7 +102,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AverageSpeed</defName>
-		<description>Carrier of this gene exhibits a standard movement pace, providing no bonuses or penalties.</description>
+		<description>Carrier of this gene possesses a gait typical of its species, providing no bonuses or penalties to movement speed.</description>
 		<label>average speed</label>
 		<stability>0</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Speed</iconPath>		
@@ -163,7 +163,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AverageSize</defName>
-		<description>Carrier of this gene represents a baseline physical size and provides no bonuses or penalties.</description>
+		<description>Carrier of this gene possesses a frame of average size for its species.</description>
 		<label>average size</label>
 		<stability>0</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Size</iconPath>		
@@ -226,7 +226,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AverageCleanliness</defName>
-		<description>Carrier of this gene maintains a baseline level of hygiene, providing no bonuses or penalties.</description>
+		<description>Carrier of this gene possesses an average level of cleanliness, providing no bonuses or penalties.</description>
 		<label>average cleanliness</label>
 		<stability>0</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Filth</iconPath>		
@@ -298,7 +298,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AverageWildness</defName>
-		<description>Carrier of this gene exhibits standard behavioral tendencies, providing no bonuses or penalties.</description>
+		<description>Carrier of this gene possesses a temperament typical of its species, providing no bonuses or penalties to wildness.</description>
 		<label>average wildness</label>
 		<stability>0</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Wildness</iconPath>				
@@ -319,7 +319,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_Wild</defName>
-		<description>Carrier of this gene is feral and untamable, exhibiting high wildness and a strong tendency to turn manhunter when stressed.</description>
+		<description>Carrier of this gene possesses a fiercely independent temperament. It is difficult to tame, prone to tantrums and liable to turn manhunter when injured, roped or subjected to a failed taming attempt.</description>
 		<label>wild</label>
 		<stability>2</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Wildness</iconPath>
@@ -358,7 +358,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_SlowMetabolism</defName>
-		<description>Carrier of this gene has an efficient metabolism, reducing the amount of food required and allowing for slower, more deliberate eating.</description>
+		<description>Carrier of this gene possesses an efficient metabolism, requiring less food and eating slightly faster than usual.</description>
 		<label>slow metabolism</label>
 		<stability>-1</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_HungerRate</iconPath>		
@@ -371,7 +371,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AverageMetabolism</defName>
-		<description>Carrier of this gene has a standard metabolic rate, providing no bonuses or penalties.</description>
+		<description>Carrier of this gene possesses a standard metabolic rate, providing no bonuses or penalties.</description>
 		<label>average metabolism</label>
 		<stability>0</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_HungerRate</iconPath>	
@@ -392,7 +392,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_VeryFastMetabolism</defName>
-		<description>Carrier of this gene has a ravenous metabolism, needing near-constant food intake to survive, though they process nutrition less efficiently.</description>
+		<description>Carrier of this gene possesses an exceptionally fast metabolism. It grows hungry quickly, eats slowly and can store less nutrition between meals.</description>
 		<label>very fast metabolism</label>
 		<stability>2</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_HungerRate</iconPath>
@@ -435,7 +435,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AverageBuild</defName>
-		<description>Carrier of this gene represents a standard build, providing no bonuses or penalties to meat yield.</description>
+		<description>Carrier of this gene possesses an average build, providing no bonuses or penalties to meat yield.</description>
 		<label>average build</label>
 		<stability>0</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_MeatYield</iconPath>		
@@ -470,7 +470,7 @@
 	
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AdvancedIntelligence</defName>
-		<description>Carrier of this gene possesses an advanced intellect, enabling the learning of complex tasks and advanced trainability.</description>
+		<description>Carrier of this gene possesses an exceptional capacity for learning, allowing it to master complex tasks. It rarely wanders off.</description>
 		<label>advanced intelligence</label>
 		<stability>-2</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Intelligence</iconPath>
@@ -484,7 +484,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_IntermediateIntelligence</defName>
-		<description>Carrier of this gene possesses a basic level of intellect, allowing for intermediate training and command recognition.</description>
+		<description>Carrier of this gene possesses a knack for learning commands, allowing it to master tasks of intermediate difficulty. It wanders off less often than usual.</description>
 		<label>intermediate intelligence</label>
 		<stability>-1</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Intelligence</iconPath>	
@@ -496,7 +496,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AverageIntelligence</defName>
-		<description>Carrier of this gene exhibits standard animal intelligence, offering no special trainability.</description>
+		<description>Carrier of this gene possesses ordinary animal intelligence, with no aptitude for specialized training.</description>
 		<label>average intelligence</label>
 		<stability>0</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Intelligence</iconPath>		
@@ -534,7 +534,7 @@
 	
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_BountifulMilk</defName>
-		<description>Carrier of this gene produces vast quantities of milk, significantly increasing the resource yield per milking session while optimizing production intervals.</description>
+		<description>Carrier of this gene possesses exceptionally productive secretory glands, substantially increasing the yield per milking.</description>
 		<label>bountiful milk</label>
 		<stability>-2</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_MilkYield</iconPath>
@@ -548,7 +548,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AbundantMilk</defName>
-		<description>Carrier of this gene produces a high amount of milk, improving the yield per milking session.</description>
+		<description>Carrier of this gene possesses highly productive secretory glands, increasing the yield per milking.</description>
 		<label>abundant milk</label>
 		<stability>-1</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_MilkYield</iconPath>	
@@ -560,7 +560,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AverageMilk</defName>
-		<description>Carrier of this gene produces a standard amount of milk, providing no bonuses or penalties.</description>
+		<description>Carrier of this gene possesses normally productive secretory glands, yielding the usual amount at each milking.</description>
 		<label>average milk yield</label>
 		<stability>0</stability>
 		<isSpecialized>true</isSpecialized>
@@ -569,7 +569,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_MeagerMilk</defName>
-		<description>Carrier of this gene produces a reduced amount of milk per milking session.</description>
+		<description>Carrier of this gene possesses underactive secretory glands, reducing the yield per milking and adding a day between milkings.</description>
 		<label>meager milk</label>
 		<stability>1</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_MilkYield</iconPath>	
@@ -584,7 +584,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_DryMilk</defName>
-		<description>Carrier of this gene produces very little milk, with significantly diminished yields per milking session.</description>
+		<description>Carrier of this gene possesses severely underactive secretory glands, greatly reducing the yield per milking and adding two days between milkings.</description>
 		<label>dry milk</label>
 		<stability>2</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_MilkYield</iconPath>
@@ -619,7 +619,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_ThickWool</defName>
-		<description>Carrier of this gene grows a dense coat, improving the total wool yield per shearing session.</description>
+		<description>Carrier of this gene possesses a dense coat that yields more wool at each shearing and regrows more quickly.</description>
 		<label>thick wool</label>
 		<stability>-1</stability>
 		<isSpecialized>true</isSpecialized>
@@ -632,7 +632,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AverageWool</defName>
-		<description>Carrier of this gene produces a standard amount of wool, providing no bonuses or penalties.</description>
+		<description>Carrier of this gene possesses a typical fleece, providing no bonuses or penalties to wool yield or regrowth.</description>
 		<label>average wool yield</label>
 		<isSpecialized>true</isSpecialized>
 		<stability>0</stability>
@@ -641,7 +641,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_SparseWool</defName>
-		<description>Carrier of this gene produces a reduced amount of wool per shearing session.</description>
+		<description>Carrier of this gene possesses a thin coat that yields less wool at each shearing and regrows more slowly.</description>
 		<label>sparse wool</label>
 		<isSpecialized>true</isSpecialized>
 		<stability>1</stability>
@@ -654,7 +654,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_BareWool</defName>
-		<description>Carrier of this gene produces very little wool, with significantly diminished yields per shearing session.</description>
+		<description>Carrier of this gene possesses a scant coat that yields half the usual amount of wool and takes considerably longer to regrow.</description>
 		<label>bare wool</label>
 		<isSpecialized>true</isSpecialized>
 		<stability>2</stability>
@@ -688,7 +688,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AnimalProductsYield_High</defName>
-		<description>Carrier of this gene produces a high amount of animal products, improving the total yield from each collection.</description>
+		<description>Carrier of this gene possesses an above-average capacity to produce resources, yielding more at each collection and allowing more frequent harvesting.</description>
 		<label>high animal product yield</label>
 		<stability>-1</stability>
 		<isSpecialized>true</isSpecialized>
@@ -701,7 +701,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AnimalProductsYield_Average</defName>
-		<description>Carrier of this gene produces a standard amount of animal products, providing no bonuses or penalties.</description>
+		<description>Carrier of this gene possesses an average capacity to produce resources, providing no bonuses or penalties to yield or collection frequency.</description>
 		<label>average animal product yield</label>
 		<isSpecialized>true</isSpecialized>
 		<stability>0</stability>
@@ -710,7 +710,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AnimalProductsYield_Low</defName>
-		<description>Carrier of this gene produces a reduced amount of animal products, lowering the total yield from each collection.</description>
+		<description>Carrier of this gene possesses a reduced capacity to produce resources, yielding less at each collection and requiring more time between harvests.</description>
 		<label>low animal product yield</label>
 		<isSpecialized>true</isSpecialized>
 		<stability>1</stability>
@@ -723,7 +723,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AnimalProductsYield_VeryLow</defName>
-		<description>Carrier of this gene produces very few animal products, with significantly diminished yields from each collection.</description>
+		<description>Carrier of this gene possesses a severely limited capacity to produce resources, yielding half the usual amount at each collection and requiring considerably more time between harvests.</description>
 		<label>scarce animal products</label>
 		<isSpecialized>true</isSpecialized>
 		<stability>2</stability>
@@ -781,8 +781,8 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AverageLitters</defName>
-		<description>Carrier of this gene has an average litter size and produces the standard amount of babies.</description>
-		<label>average litters</label>
+		<description>Carrier of this gene possesses a reproductive capacity typical of its species, providing no bonuses or penalties to litter size.</description>
+		<label>average litter size</label>
 		<stability>0</stability>
 		<isSpecialized>true</isSpecialized>
 		<iconPath>UI/AnimalGenes/AnimalGene_LitterSize</iconPath>		
@@ -812,7 +812,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_StuntedLitters</defName>
-		<description>Carrier of this gene cannot produce more than one offspring at a time, and has a notable chance for stillbirths.</description>
+		<description>Carrier of this gene cannot produce more than one offspring at a time and has a considerable risk of stillbirth.</description>
 		<label>stunted litters</label>	
 		<stability>2</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_LitterSize</iconPath>
@@ -866,7 +866,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AverageBaconYield</defName>
-		<description>Carrier of this gene has an average, healthy layer of fat that provides an expected bacon yield upon butchering.</description>
+		<description>Carrier of this gene possesses an average layer of fat, yielding the usual amount of bacon when butchered.</description>
 		<label>average bacon yield</label>
 		<stability>0</stability>
 		<isSpecialized>true</isSpecialized>
@@ -878,7 +878,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_LowBaconYield</defName>
-		<description>Carrier of this gene has below-average fat reserves, producing slightly less bacon when butchered.</description>
+		<description>Carrier of this gene possesses thin layers of fat, yielding half the usual amount of bacon when butchered.</description>
 		<label>low bacon yield</label>
 		<stability>1</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_BaconYield</iconPath>	
@@ -937,7 +937,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AveragePackCapacity</defName>
-		<description>Carrier of this gene represents a baseline capacity for transport and provides no bonuses or penalties.</description>
+		<description>Carrier of this gene possesses average load-bearing strength, providing no bonuses or penalties to carrying capacity.</description>
 		<label>average pack capacity</label>
 		<stability>0</stability>
 		<isSpecialized>true</isSpecialized>
@@ -973,7 +973,7 @@
 		<!-- Egg yield -->
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AbundantEggYield</defName>
-		<description>Carrier of this gene produces an exceptional number of eggs, rapidly expanding its population when allowed to breed.</description>
+		<description>Carrier of this gene possesses an exceptionally active reproductive cycle. It lays clutches more frequently and produces one extra egg per clutch.</description>
 		<label>abundant egg yield</label>
 		<stability>-2</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_LitterSize</iconPath>
@@ -1002,7 +1002,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_AverageEggYield</defName>
-		<description>Carrier of this gene lays an average amount of eggs.</description>
+		<description>Carrier of this gene possesses a typical reproductive cycle. It lays clutches of the usual size at regular intervals.</description>
 		<label>average egg yield</label>
 		<stability>0</stability>
 		<isSpecialized>true</isSpecialized>
@@ -1023,8 +1023,8 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_BarrenEggYield</defName>
-		<description>Carrier of this gene produces eggs only rarely, making it poorly suited for breeding.</description>
-		<label>barren egg yield</label>
+		<description>Carrier of this gene possesses a slow reproductive cycle. The interval between clutches doubles, and each clutch contains one fewer egg, down to a minimum of one.</description>
+		<label>meager egg yield</label>
 		<stability>2</stability>
 		<isSpecialized>true</isSpecialized>
 		<marketValueFactor>0.9</marketValueFactor>
@@ -1041,7 +1041,7 @@
 	<!-- Sterility -->
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_Infertile</defName>
-		<description>Carrier of this gene cannot produce offspring and will never fight for alpha status.</description>
+		<description>Carrier of this gene is incapable of producing offspring. Whatever desirable characteristics it possesses, its bloodline ends here. It will never fight for alpha status.</description>
 		<label>infertile</label>
 		<stability>3</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Infertile</iconPath>
