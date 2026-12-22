@@ -190,7 +190,7 @@
 	<!-- Filth genes -->
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_Clean</defName>
-		<description>Carrier of this gene is exceptionally hygienic, generating almost no filth and exhibiting a high resistance to common animal illnesses.</description>
+		<description>Carrier of this gene is exceptionally hygienic, generating almost no filth.</description>
 		<label>clean</label>
 		<stability>-2</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Filth</iconPath>
@@ -203,7 +203,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_Tidy</defName>
-		<description>Carrier of this gene is well-groomed and clean, resulting in reduced filth generation and improved resistance to illness.</description>
+		<description>Carrier of this gene is well-groomed and clean, resulting in reduced filth generation.</description>
 		<label>tidy</label>
 		<stability>-1</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Filth</iconPath>
@@ -222,7 +222,7 @@
 	</VEF.AnimalGenes.AnimalGeneDef>
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_Filthy</defName>
-		<description>Carrier of this gene is prone to creating messes, increasing the rate of filth generation and slightly increasing susceptibility to disease.</description>
+		<description>Carrier of this gene is prone to creating messes, increasing the rate of filth generation and increasing susceptibility to disease.</description>
 		<label>filthy</label>
 		<stability>1</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_Filth</iconPath>
