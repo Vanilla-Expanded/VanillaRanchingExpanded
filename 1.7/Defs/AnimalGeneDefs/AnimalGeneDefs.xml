@@ -783,7 +783,7 @@
 	<VEF.AnimalGenes.AnimalGeneDef>
 		<defName>VRE_StuntedLitters</defName>
 		<description>Carrier of this gene cannot produce more than one offspring at a time and has a considerable risk of stillbirth.</description>
-		<label>stunted litters</label>	
+		<label>stunted litters</label>
 		<stability>2</stability>
 		<iconPath>UI/AnimalGenes/AnimalGene_LitterSize</iconPath>
 		<isSpecialized>true</isSpecialized>
